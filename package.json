@@ -1,14 +1,17 @@
+
 {
   "name": "sherri-md-bot",
   "version": "1.0.0",
-  "description": "SHERRI MD BOT - WhatsApp multi-device bot for Node.js 20",
+  "description": "SHERRI MD BOT - Multi User WhatsApp Bot",
   "type": "module",
-  "main": "src/index.js",
+  "main": "src/server.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
   },
-  "engines": { "node": ">=20.0.0" },
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "dependencies": {
     "@whiskeysockets/baileys": "^6.7.18",
     "pino": "^9.6.0",
